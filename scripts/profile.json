@@ -1,0 +1,52 @@
+{
+  "user": "wayne15r-hue",
+  "name": "Omkar",
+  "fullName": "Omkar Bahirat",
+  "role": "Operations & AI Automation Leader",
+  "location": "Pune, India",
+  "about": [
+    ["HEAD", "Building Helios for project delivery and team operations."],
+    ["BUILD", "Made a local-first workbench for voice interview practice."],
+    ["OPS", "Lead teams and automate repetitive service workflows."]
+  ],
+  "tools": [
+    ["TS", "TypeScript"], ["N", "Next.js"], ["R", "React"], ["Sup", "Supabase"],
+    ["Py", "Python"], ["API", "FastAPI"], ["OL", "Ollama"], ["GH", "GitHub Actions"]
+  ],
+  "projects": [
+    {
+      "name": "Helios",
+      "label": "CURRENT BUILD",
+      "description": "Work management, approvals and AI-assisted planning in one workspace.",
+      "tags": "Next.js  /  TypeScript  /  Supabase",
+      "url": "https://github.com/wayne15r-hue/project-management-board"
+    },
+    {
+      "name": "Helios Interviewer",
+      "label": "LOCAL AI",
+      "description": "Local-first voice practice, mock interviews and transcript-linked feedback.",
+      "tags": "Python  /  FastAPI  /  Ollama",
+      "url": "https://github.com/wayne15r-hue/Helios-interviewer"
+    },
+    {
+      "name": "Paperclip",
+      "label": "CASE STUDY",
+      "description": "A chief-of-staff agent coordinates research, sales prep and technical evaluation.",
+      "tags": "Agent orchestration  /  Operations",
+      "url": "https://omkar-bahirat.vercel.app/#systems"
+    },
+    {
+      "name": "Resume Matcher",
+      "label": "OPEN-SOURCE FORK",
+      "description": "A fork of srbhr’s AI toolkit for tailoring résumés to job descriptions.",
+      "tags": "Python  /  Open source",
+      "url": "https://github.com/wayne15r-hue/Resume-Matcher"
+    }
+  ],
+  "languageRepos": ["project-management-board", "Helios-interviewer"],
+  "links": [
+    ["Portfolio", "https://omkar-bahirat.vercel.app/"],
+    ["LinkedIn", "https://www.linkedin.com/in/omkarbahirat17/"],
+    ["GitHub", "https://github.com/wayne15r-hue"]
+  ]
+}

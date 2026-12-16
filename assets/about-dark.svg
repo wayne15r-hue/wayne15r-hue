@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="241" viewBox="0 0 784 241" role="img" aria-labelledby="title">
+<title id="title">About Omkar, formatted as a Git log.</title>
+<style>
+  text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  .mono{font-family:ui-monospace,"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace}
+  .rise,.wave,.wipe,.flip{transform-box:fill-box;transform-origin:center;animation-delay:var(--delay,0s)}
+  .rise{animation-name:rise;animation-duration:8s;animation-iteration-count:infinite}
+  .wave{animation-name:wave;animation-duration:8s;animation-iteration-count:infinite}
+  .flip{animation-name:flip;animation-duration:8s;animation-iteration-count:infinite}
+  .wipe{animation-name:wipe;animation-duration:8s;animation-iteration-count:infinite}
+  @keyframes rise{0%,100%{opacity:0;transform:translateY(6px)} 12%,91%{opacity:1;transform:none}}
+  @keyframes wave{0%,100%{opacity:0} 14%,91%{opacity:1}}
+  @keyframes flip{0%,100%{opacity:0;transform:scaleY(.2)} 13%,91%{opacity:1;transform:none}}
+  @keyframes wipe{0%,100%{stroke-dashoffset:136} 16%,90%{stroke-dashoffset:0}}
+  @media(prefers-reduced-motion:reduce){.rise,.wave,.wipe,.flip{animation:none} .wipe{stroke-dashoffset:0}}
+</style>
+<rect x="0.5" y="0.5" width="783" height="240" rx="16" fill="#0d1412" stroke="#263c30"/>
+<text x="28" y="45" font-size="21" fill="#74ec9c" class="mono" font-weight="700">$ git log --about</text><path class="wipe" d="M 42,78 V 214" stroke="#2c854c" stroke-width="2" stroke-dasharray="136" fill="none"/><g class="rise" style="--delay:0.12s"><rect x="36" y="84" width="12" height="12" rx="2" fill="#74ec9c" /><text x="64" y="97" font-size="16" fill="#74ec9c" class="mono" font-weight="700">HEAD</text><text x="145" y="98" font-size="20" fill="#edf8f0" >Building Helios for project delivery and team operations.</text></g><g class="rise" style="--delay:0.24s"><rect x="36" y="141" width="12" height="12" rx="2" fill="#40b965" /><text x="64" y="154" font-size="16" fill="#74ec9c" class="mono" font-weight="700">BUILD</text><text x="145" y="155" font-size="20" fill="#edf8f0" >Made a local-first workbench for voice interview practice.</text></g><g class="rise" style="--delay:0.36s"><rect x="36" y="198" width="12" height="12" rx="2" fill="#40b965" /><text x="64" y="211" font-size="16" fill="#74ec9c" class="mono" font-weight="700">OPS</text><text x="145" y="212" font-size="20" fill="#edf8f0" >Lead teams and automate repetitive service workflows.</text></g>
+</svg>
