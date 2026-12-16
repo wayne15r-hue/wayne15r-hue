@@ -37,7 +37,7 @@
 
 **Stack** · TypeScript, Next.js, React, Supabase, Python, FastAPI, Ollama, GitHub Actions
 
-**Activity** · 87 contributions in the past year, 4-day best streak, 9 public repos.
+**Activity** · 90 contributions in the past year, 4-day best streak, 10 public repos.
 
 **Code languages** · TypeScript 72%, PLpgSQL 15%, Python 6%, JavaScript 5%, Other 2%.
 
